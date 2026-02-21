@@ -4,7 +4,7 @@ import { FaWhatsapp, FaFacebookF, FaTelegramPlane } from 'react-icons/fa';
 
 const SocialSidebar = () => {
   return (
-    <div className="fixed right-2 bottom-0 -translate-y-1/2 flex flex-col gap-6 z-50">
+    <div className="hidden fixed right-2 bottom-0 -translate-y-1/2 flex flex-col gap-6 z-50">
       
       {/* WhatsApp - Simple Green Circle */}
       <div className="max-sm:w-10 mx-auto max-sm:h-10 w-12 h-12 bg-[#25D366] rounded-full flex items-center justify-center shadow-lg cursor-pointer hover:scale-110 transition-transform">
@@ -60,5 +60,6 @@ const SocialSidebar = () => {
     </div>
   );
 };
+
 
 export default SocialSidebar;
