@@ -21,7 +21,7 @@ export default function Home() {
         <LiveGames />
         <div>
           <BottomNav />
-          
+          <SocialSidebar />
         </div>
     </div>
   );
