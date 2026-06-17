@@ -40,12 +40,15 @@ const Navbar = () => {
         {/* Left Side Menu */}
         <SheetMenu />
 
-        {/* Logo Section */}
-        <div className="flex items-baseline">
-          <Link href="/">
-            <img src="https://images.2131321.com/wsd-images-prod/we999bdtf5/fe_setting/web_logo/wps_ck44_new_color-Photoroom_20250730060927.png" className="w-52 max-sm:w-20" />
-          </Link>
-        </div>
+       {/* Logo Section */}
+<div className="flex items-baseline">
+  <Link href="/">
+    <span className="text-2xl font-bold tracking-wide text-gray-900 max-sm:text-lg">
+      spbabu
+    </span>
+  </Link>
+</div>
+        
       </div>
 
       {user ?
